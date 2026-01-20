@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <title>ご注文手続き | stem グリーンオンラインショップ</title>
+    <meta name="description" content="stem グリーンオンラインショップのご注文手続き">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+
+<body>
+    <div id="container">
+
+        <main id="main-area">
+
+            <section class="checkout-section">
+                <h2 class="page-title">ご注文手続き</h2>
+                <p class="lead-text">
+                    カートの内容をご確認の上、配送先情報・お支払い方法をご入力ください。<br>
+                    ご入力後、「注文を確定する」ボタンを押して注文を完了してください。
+                </p>
+
+                <div class="cart-summary">
+                    <h3>注文商品一覧</h3>
+                    <div>フィカス・エラスティカx 1個 : &yen;6,800</div>
+
+                    <div class="total-price">
+                        <p>小計: &yen;6,800</p>
+                        <p>送料: &yen;800</p>
+                        <p><strong>合計金額 (税込): &yen;7,600</strong></p>
+                    </div>
+                </div>
+                <form action="order-complete.html" method="post" class="checkout-form">
+
+                    <p class="required-note">※は必須項目です</p>
+
+                    <h3>1. お客様情報・配送先情報</h3>
+
+                    <div class="form-group">
+                        <label for="name">お名前 <span class="required-tag">※</span></label>
+                        <input type="text" id="name" name="name" required placeholder="例：山田 太郎">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">メールアドレス <span class="required-tag">※</span></label>
+                        <input type="email" id="email" name="email" required placeholder="例：mail@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tel">電話番号 <span class="required-tag">※</span></label>
+                        <input type="tel" id="tel" name="tel" required placeholder="例：09012345678 (ハイフン不要)">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="postcode">郵便番号 <span class="required-tag">※</span></label>
+                        <input type="text" id="postcode" name="postcode" required placeholder="例：1000001 (ハイフン不要)">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">ご住所 <span class="required-tag">※</span></label>
+                        <input type="text" id="address" name="address" required placeholder="例：東京都千代田区〇〇1-2-3">
+                    </div>
+
+                    <h3>2. お支払い方法</h3>
+                    <div class="form-group">
+                        <div class="radio-group">
+                            <label><input type="radio" name="payment" value="credit" required> クレジットカード</label>
+                            <label><input type="radio" name="payment" value="bank"> 銀行振込</label>
+                            <label><input type="radio" name="payment" value="cod"> 代金引換</label>
+                        </div>
+                    </div>
+
+                    <h3>3. 備考欄・お届け希望日</h3>
+
+                    <div class="form-group">
+                        <label for="delivery-date">お届け希望日</label>
+                        <input type="date" id="delivery-date" name="delivery-date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">特記事項・その他ご要望</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="その他、配送に関するご要望などあればご記入ください。"></textarea>
+                    </div>
+
+                    <div class="consent-group">
+                        <label>
+                            <input type="checkbox" id="privacy-agree" name="privacy-agree" required>
+                            <a href="privacy-policy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意する <span
+                                class="required-tag">※</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn final-confirm-btn">注文を確定する</button>
+
+                </form>
+            </section>
+
+        </main>
+
+        <aside id="sub-area" style="display:none;"></aside>
+
+    </div>
+
+</body>
+
+</html>
